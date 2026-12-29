@@ -33,7 +33,7 @@ class TestRegisterForm:
         """Register with success."""
         form = RegisterForm(
             username="newusername",
-            email="new@test.test",
+            email="new@example.com",
             password="example",
             confirm="example",
         )
